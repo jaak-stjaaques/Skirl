@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.0.3
+
+- The boot page shows only the logo, the name and the version: the sentence "THREE DRONES  ONE CHANTER" is gone (from
+  the screenshots, the manual, the README and the Firmware Hub card too).
+- Releases on merge: a merged pull request that brings a new version is released by itself
+  (`.github/workflows/release-on-merge.yml`).
+
 ## 0.0.2
 
 The first release of SKIRL, tested on a real FM-1: a synth played like a bagpipe, not sounding like one. A chanter with
